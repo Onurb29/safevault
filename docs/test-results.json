@@ -1,0 +1,140 @@
+{
+  "run_utc": "2026-11-19T19:31:55.6727153+00:00",
+  "dotnet_cases": [
+    {
+      "case": "Admin_dashboard_enforces_401_403_200",
+      "outcome": "Passed",
+      "duration": "00:00:00.1228700"
+    },
+    {
+      "case": "Amount_and_memo_are_protected_in_the_database_and_round_trip",
+      "outcome": "Passed",
+      "duration": "00:00:00.1094290"
+    },
+    {
+      "case": "Bad_credentials_return_generic_response_and_five_failures_lock_account",
+      "outcome": "Passed",
+      "duration": "00:00:00.5303380"
+    },
+    {
+      "case": "Bearer_handler_rejects_invalid_test_tickets(\"audience\")",
+      "outcome": "Passed",
+      "duration": "00:00:00.0902720"
+    },
+    {
+      "case": "Bearer_handler_rejects_invalid_test_tickets(\"expiry\")",
+      "outcome": "Passed",
+      "duration": "00:00:00.1568749"
+    },
+    {
+      "case": "Bearer_handler_rejects_invalid_test_tickets(\"issuer\")",
+      "outcome": "Passed",
+      "duration": "00:00:00.0934760"
+    },
+    {
+      "case": "Bearer_handler_rejects_invalid_test_tickets(\"key\")",
+      "outcome": "Passed",
+      "duration": "00:00:00.0687030"
+    },
+    {
+      "case": "Cleartext_http_is_rejected",
+      "outcome": "Passed",
+      "duration": "00:00:00.0041090"
+    },
+    {
+      "case": "Concurrent_refresh_allows_one_rotation",
+      "outcome": "Passed",
+      "duration": "00:00:00.1258330"
+    },
+    {
+      "case": "Identity_stores_distinct_salted_hashes_for_equal_passwords",
+      "outcome": "Passed",
+      "duration": "00:00:00.0671060"
+    },
+    {
+      "case": "Invalid_financial_record_is_rejected_before_storage",
+      "outcome": "Passed",
+      "duration": "00:00:00.0656790"
+    },
+    {
+      "case": "Invalid_registration_fields_return_400(\"\",\"u@example.test\")",
+      "outcome": "Passed",
+      "duration": "00:00:00.0020250"
+    },
+    {
+      "case": "Invalid_registration_fields_return_400(\"<b>name</b>\",\"u@example.test\")",
+      "outcome": "Passed",
+      "duration": "00:00:00.0009020"
+    },
+    {
+      "case": "Invalid_registration_fields_return_400(\"o'brien\",\"u@example.test\")",
+      "outcome": "Passed",
+      "duration": "00:00:00.0009350"
+    },
+    {
+      "case": "Invalid_registration_fields_return_400(\"two names\",\"u@example.test\")",
+      "outcome": "Passed",
+      "duration": "00:00:00.0011700"
+    },
+    {
+      "case": "Invalid_registration_fields_return_400(\"valid.name\",\"User <u@example.test>\")",
+      "outcome": "Passed",
+      "duration": "00:00:00.0007410"
+    },
+    {
+      "case": "Invalid_registration_fields_return_400(\"valid.name\",\"invalid\")",
+      "outcome": "Passed",
+      "duration": "00:00:00.0011050"
+    },
+    {
+      "case": "Private_records_are_scoped_to_owner_even_for_admin",
+      "outcome": "Passed",
+      "duration": "00:00:00.0196960"
+    },
+    {
+      "case": "Public_registration_cannot_assign_roles",
+      "outcome": "Passed",
+      "duration": "00:00:00.0097200"
+    },
+    {
+      "case": "Refresh_is_single_use_and_logout_revokes_access_and_refresh",
+      "outcome": "Passed",
+      "duration": "00:00:00.1085810"
+    },
+    {
+      "case": "TestForSQLInjection",
+      "outcome": "Passed",
+      "duration": "00:00:00.0514340"
+    },
+    {
+      "case": "TestForXSS",
+      "outcome": "Passed",
+      "duration": "00:00:00.0127910"
+    },
+    {
+      "case": "Username_length_boundaries(100,True)",
+      "outcome": "Passed",
+      "duration": "00:00:00.0000610"
+    },
+    {
+      "case": "Username_length_boundaries(101,False)",
+      "outcome": "Passed",
+      "duration": "00:00:00.0000170"
+    },
+    {
+      "case": "Username_length_boundaries(2,False)",
+      "outcome": "Passed",
+      "duration": "00:00:00.0011110"
+    },
+    {
+      "case": "Username_length_boundaries(3,True)",
+      "outcome": "Passed",
+      "duration": "00:00:00.0007490"
+    }
+  ],
+  "browser_passes": [
+    "Stored punctuation and markup display as one literal text node",
+    "A delayed list from a prior account cannot appear after sign-in",
+    "Operator grants Admin and the dashboard still isolates private records"
+  ]
+}

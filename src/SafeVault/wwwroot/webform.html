@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SafeVault | Financial records</title><link rel="stylesheet" href="/vault.css"><script type="module" src="/vault.js"></script></head>
+<body><header><h1>SafeVault</h1><span>Financial records</span></header>
+<main><noscript>This application requires JavaScript to sign in and manage records.</noscript>
+<p id="status" role="status" aria-live="polite"></p>
+<section id="auth">
+  <nav aria-label="Account"><button id="show-login" type="button">Sign in</button><button id="show-register" type="button">Create account</button></nav>
+  <form id="login" method="post" action="/api/login">
+    <h2>Sign in</h2>
+    <label>Username<input name="username" autocomplete="username" required maxlength="100"></label>
+    <label>Password<input name="password" type="password" autocomplete="current-password" required maxlength="128"></label>
+    <button>Sign in to SafeVault</button>
+  </form>
+  <form id="register" method="post" action="/submit" hidden>
+    <h2>Create an account</h2>
+    <label>Username<input name="username" autocomplete="username" required minlength="3" maxlength="100" aria-describedby="username-hint"></label>
+    <small id="username-hint">3–100 letters, numbers, periods, underscores or hyphens. Use ASCII letters.</small>
+    <label>Email<input name="email" type="email" autocomplete="email" required maxlength="100"></label>
+    <label>Password<input name="password" type="password" autocomplete="new-password" required minlength="15" maxlength="128" aria-describedby="password-hint"></label>
+    <small id="password-hint">Use a passphrase of 15–128 characters.</small>
+    <button>Register</button>
+  </form>
+</section>
+<section id="vault" hidden>
+  <div class="bar"><h2>My records</h2><button id="logout" type="button">Sign out</button></div>
+  <p id="account"></p>
+  <form id="search" method="post"><label>Exact reference<input name="reference" maxlength="100" type="search"></label><button>Search records</button></form>
+  <ul id="records" aria-label="Financial records"></ul>
+  <form id="add" method="post"><h2>Add a record</h2>
+    <label>Reference<input name="reference" maxlength="100" required></label>
+    <label>Amount in CAD cents<input name="amountCents" type="number" step="1" min="-100000000" max="100000000" required></label>
+    <label>Memo<input name="memo" maxlength="500" required></label>
+    <button>Save record</button>
+  </form>
+  <section id="admin" hidden><h2>Admin dashboard</h2><p id="stats"></p></section>
+</section>
+</main></body></html>

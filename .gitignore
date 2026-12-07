@@ -1,0 +1,17 @@
+bin/
+obj/
+.vs/
+.idea/
+TestResults/
+vault-data/
+*.db
+*.db-*
+*.pfx
+*.pem
+keys/
+.env
+.env.*
+appsettings.Local.json
+*.local.http
+__pycache__/
+.venv/

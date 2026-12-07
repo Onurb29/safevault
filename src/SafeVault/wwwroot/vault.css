@@ -1,0 +1,115 @@
+:root {
+  color-scheme: light;
+  font: 16px/1.5 "Inter", system-ui, sans-serif;
+  color: #17362d;
+  background: #f4f7f4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+header {
+  background: #173e31;
+  color: white;
+  padding: 1.2rem max(1.4rem,calc((100% - 40rem)/2));
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+h1 {
+  font-size: 1.55rem;
+  margin: 0;
+}
+
+h2 {
+  font-size: 1.25rem;
+  margin: .25rem 0 1rem;
+}
+
+main {
+  max-width: 43rem;
+  margin: 1.2rem auto;
+  padding: 0 1.4rem;
+}
+
+nav, .bar {
+  display: flex;
+  gap: .6rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+nav {
+  justify-content: start;
+}
+
+form, #admin {
+  padding: 1.3rem;
+  background: white;
+  border: 1px solid #b6c9c0;
+  border-radius: .5rem;
+  margin: 1rem 0;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin: .8rem 0 .2rem;
+}
+
+input {
+  display: block;
+  width: 100%;
+  font: inherit;
+  padding: .5rem;
+  border: 1px solid #81978e;
+  border-radius: .25rem;
+}
+
+button {
+  font: inherit;
+  font-weight: 600;
+  color: white;
+  background: #19523d;
+  border: none;
+  border-radius: .35rem;
+  padding: .48rem .95rem;
+  cursor: pointer;
+}
+
+form button {
+  margin-top: 1rem;
+}
+
+small {
+  color: #425f52;
+}
+
+#status:empty {
+  display: none;
+}
+
+#status {
+  padding: .6rem .8rem;
+  background: #e3eee6;
+  border-left: 3px solid #37754f;
+}
+
+ul {
+  padding-left: 1.3rem;
+}
+
+li {
+  margin: .6rem 0;
+  overflow-wrap: anywhere;
+}
+
+#account {
+  overflow-wrap: anywhere;
+}
