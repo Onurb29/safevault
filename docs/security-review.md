@@ -2,6 +2,14 @@
 
 The course starter contained a username/email form, a sample table and two empty tests. It left the server query and the browser's results view to the implementation. The new app carries forward the earlier authentication lab's Identity, JWT, roles and ownership model and adds persistent records with testable database and browser boundaries.
 
+## Vulnerabilities, fixes, and AI assistance
+
+In SafeVault, I found a privacy bug on shared browser tabs. If one user signed out while a search was still loading, their records could appear after another user signed in. I fixed this by clearing private data on sign-out and making the browser ignore responses from an earlier session. I also fixed a registration bug so that submitting an unexpected `role` field returns `400 Bad Request` and creates no account.
+
+During review, I identified two potential vulnerabilities. I addressed SQL injection by passing search values as SQLite parameters and prevented stored cross-site scripting (XSS) in the results view by rendering user-entered memos as plain text.
+
+I used **OpenAI Codex** to draft fixes and regression tests. A failing API test guided the registration fix. A browser test verified the privacy fix by delaying the first user’s response until the second user had signed in. All 26 NUnit tests and three browser scenarios passed. [Verification record](verification.md)
+
 ## Findings and fixes
 
 | Finding | Implementation decision | Verification |
